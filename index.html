@@ -36,6 +36,16 @@
             max-width: 1280px;
             margin: 0 auto;
             padding: 12px 28px 16px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .site-footer {
+            margin-top: auto;
+            padding-top: 24px;
+            display: flex;
+            justify-content: flex-end;
         }
 
         .hero-title {
@@ -63,7 +73,23 @@
 <body>
 <main>
     <h1 class="hero-title">samf<span class="dot">·</span>ai</h1>
-    <p class="hero-copy">Siden er tatt ned.</p>
+    <p class="hero-copy">Siden er tatt ned permanent.</p>
+    <p class="hero-copy">Takk og farvel!</p>
+
+    <footer class="site-footer">
+        <a href="https://www.simpleanalytics.com?referral=qosop&utm_source=hakonw.github.io&utm_content=badge" referrerpolicy="origin" target="_blank">
+          <img
+            src="https://simpleanalyticsbadges.com/hakonw.github.io?background=f5ecde&text=677779&logo=fe6f00&radius=10&counter=false"
+            width="168"
+            height="40"
+            alt="Simple Analytics"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+            crossorigin="anonymous"
+          />
+        </a>
+    </footer>
 </main>
+<script data-collect-dnt="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
 </body>
 </html>
